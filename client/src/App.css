@@ -1,0 +1,68 @@
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Language Dropdown */
+.lang-select {
+  width: 100%;
+  padding: 14px 12px;        /* bigger padding for size */
+  border-radius: 12px;       /* more rounded */
+  border: 1px solid #ddd;
+  font-size: 16px;           /* bigger font */
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  background: #f0f4ff;       /* soft background */
+  color: #333;
+  transition: all 0.3s ease;
+  appearance: none;          /* remove default arrow for modern look */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  position: relative;
+}
+
+/* Add subtle shadow and hover effect */
+.lang-select:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background: #e6ebff;
+}
+
+/* Add custom arrow using pseudo-element */
+.lang-select-wrapper {
+  position: relative;
+}
+
+.lang-select-wrapper::after {
+  content: "▼";
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #667eea;
+  font-size: 12px;
+}
+
+.lang-select:hover {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color:black;
+  border-color: #667eea;
+}
